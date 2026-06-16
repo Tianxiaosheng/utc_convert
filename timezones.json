@@ -1,0 +1,26 @@
+[
+  {
+    "label": "UTC",
+    "zone": "UTC"
+  },
+  {
+    "label": "中国上海",
+    "zone": "Asia/Shanghai"
+  },
+  {
+    "label": "美国纽约",
+    "zone": "America/New_York"
+  },
+  {
+    "label": "英国伦敦",
+    "zone": "Europe/London"
+  },
+  {
+    "label": "日本东京",
+    "zone": "Asia/Tokyo"
+  },
+  {
+    "label": "UTC+8",
+    "zone": "+08:00"
+  }
+]
